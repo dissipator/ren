@@ -1,0 +1,2 @@
+[phases.build]
+cmds = ["curl -fsSL --max-time 120 -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip && (unzip -q -o /tmp/xray.zip xray -d . || python3 -m zipfile -e /tmp/xray.zip .) && chmod +x ./xray"]
